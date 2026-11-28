@@ -404,7 +404,9 @@ kbd { font: 600 11px var(--font); border: 1px solid var(--night-line-strong); bo
 .arm-fx { position: absolute; left: 38.52%; top: 40.38%; width: 32.60%; height: 59.62%;
   -webkit-mask: var(--am) center / 100% 100% no-repeat; mask: var(--am) center / 100% 100% no-repeat; }
 .arm-fx > i { position: absolute; inset: 0; }
-/* Energy follows the mesh itself: a brightened copy of the arm, so dark gaps stay dark (no flat lime fog). */
+/* Energy follows the mesh itself: a brightened copy of the arm, so dark gaps stay dark (no flat lime fog).
+   arm-mask.png is traced on the arm, thumb and fingers only (the green haze around them is excluded) and fades
+   inwards at the edge, so the glow and the sweep never spill outside the arm. */
 .arm-glow, .arm-sweep { background: var(--plate) 57.14% 100% / 306.79% 167.74% no-repeat; mix-blend-mode: screen; }
 .arm-glow { filter: grayscale(1) sepia(1) saturate(5) hue-rotate(42deg) brightness(1.35) blur(2.5px); animation: armPulse 3.6s ease-in-out infinite; }
 /* a wave of light running from shoulder to fingertips, through the mesh */

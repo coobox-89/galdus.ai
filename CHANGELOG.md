@@ -13,6 +13,7 @@
 
 ### Fixed
 
+- Sign-in hero: the arm effects (glow, light sweep, sparks) stayed on the arm only on the old artwork. The mask is now traced on the arm, thumb and fingers of the HD artwork, excludes the green haze around them (under the forearm, between thumb and index finger) and fades inwards, so nothing spills outside the arm; sparks sit on mesh joints well inside it, and the effect uses the 2508 px image.
 - The Trademarks link on Models opened Home: it now opens the trademark disclosure (Terms, section 10) in a new tab. The sign-in page link goes to the same section, and legal pages scroll to the section named in the address.
 - Chat: the starter suggestions keep the same layout for every persona (two on top, the third centred below) and the persona description reserves two lines, so the persona cards never jump when you switch. The Tutor card no longer ends with a double full stop.
 
